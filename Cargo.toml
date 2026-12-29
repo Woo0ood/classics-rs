@@ -2,6 +2,7 @@
 name = "classics-rs"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "用 Rust 重写《圣经》和《史记》。太初有道，后来有了类型。"
 publish = false
 
